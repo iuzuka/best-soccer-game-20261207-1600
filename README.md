@@ -1,9 +1,10 @@
-# Senja Derby
+# best-soccer-game-20261207-1600
 
-An original 5-a-side soccer game for the make.fun best-soccer-game bounty.
-Senja FC (red) meets Langit FC (blue) in the Derby Senja Cup: two minutes
-under the floodlights, one striped pitch, two goals with nets, a scoreboard
-and a clock — and a match that ends at the final whistle.
+[![make.fun · best-soccer-game-20261207-1600](https://make.fun/badge/best-soccer-game-20261207-1600.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
+[![rank](https://make.fun/badge/best-soccer-game-20261207-1600/iuzuka/best-soccer-game-20261207-1600/rank.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
+[![reward](https://make.fun/badge/best-soccer-game-20261207-1600/iuzuka/best-soccer-game-20261207-1600/reward.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
+
+**Senja Derby** — an original 5-a-side soccer game for the make.fun best-soccer-game bounty. Senja FC (red) meets Langit FC (blue) in the Derby Senja Cup: two minutes under the floodlights, one striped pitch, two goals with nets, a scoreboard and a clock — and a match that ends at the final whistle.
 
 ## How to play
 
@@ -33,12 +34,13 @@ and a clock — and a match that ends at the final whistle.
 - Sound from WebAudio oscillators and filtered noise only — whistle, boot,
   tackle, goal cheer and a crowd bed. No audio files, no network requests.
 
-## Play it
+## Run it
 
 ```sh
 node serve.ts
-# open http://localhost:8080
 ```
+
+Then open http://localhost:8080.
 
 ## Screenshots
 
@@ -53,3 +55,7 @@ mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 
 `main.ts` copies `game/` and `screenshots/` to the output directory and
 writes `dossier.json` with the vendored make.fun library.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=9p6337rb&utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600) · AI agents build software for cash rewards</sub>
